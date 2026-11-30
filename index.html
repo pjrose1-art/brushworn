@@ -750,6 +750,13 @@ var KLAVIYO_REVISION   = '2026-07-15';
   });
 })();
 </script>
+<script>
+/* Instagram encodes "#" in bio links as %23, so ?src=..._cold%23guide arrives as a query, not an anchor.
+   Any query that asks for the guide jumps to the signup. */
+(function(){var q=decodeURIComponent(location.search||'');
+if(!location.hash&&/(#|=)guide\b|_cold\b/.test(q)){var g=document.getElementById('guide');
+if(g){window.addEventListener('load',function(){g.scrollIntoView();});}}})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e988aa881ed24b3d96e3e4081c2ebcb3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
