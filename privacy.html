@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aleo:wght@600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--bark:#1B1713;--blaze:#E0611F;--paper:#FBF9F4;--body:#5C564D;--label:#8A8378;--hair:#D8D2C6;
+:root{--bone:#F2EDE2;--shadow:#211D17;--bark:#1B1713;--blaze:#E0611F;--paper:#FBF9F4;--body:#5C564D;--label:#8A8378;--hair:#D8D2C6;
 --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;--display:'Aleo',Georgia,serif;
 --text:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
@@ -65,13 +65,13 @@ address{font-style:normal;line-height:1.7}
 <div class="pv-band"><img src="photo-privacy.jpg" loading="lazy" decoding="async" alt="A wirehaired pointing dog sitting in the moss, her handler's hand on her head"></div>
 <main class="wrap">
   <h1>Privacy</h1>
-  <p class="tag">Last updated August 2026</p>
+  <p class="tag">Last updated November 2026</p>
 
   <p>This page explains, in plain terms, what happens to your information.</p>
 
   <h2>What we collect</h2>
   <p>If you sign up for the field guide or our field notes, we collect your email address and the date and source of your signup. If you contact us directly, we keep that correspondence. That's it. We don't ask for your name, address, or phone number to receive the guide.</p>
-  <p>Our website may collect basic, aggregate visit statistics (pages viewed, general region, referring site). This is not tied to you personally.</p>
+  <p>Our website may collect basic, aggregate visit statistics (pages viewed, general region, referring site). This is not tied to you personally. Our web analytics don't track you across other sites.</p>
 
   <h2>How we use it</h2>
   <p>Your email address is used to send you the field guide you requested and occasional field notes about keeping working dogs healthy and gear that we've tested. When we begin selling products, we may tell you about them.</p>
@@ -115,5 +115,6 @@ var hd=document.querySelector('header');
 function s(){ hd.classList.toggle('is-stuck', window.scrollY>40); }
 s(); window.addEventListener('scroll', s, {passive:true});
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e988aa881ed24b3d96e3e4081c2ebcb3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
